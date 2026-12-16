@@ -1,0 +1,184 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5f6f8;
+  color: #172033;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.page-shell {
+  min-height: 100vh;
+  padding: 64px 24px;
+}
+
+.tester {
+  width: min(100%, 720px);
+  margin: 0 auto;
+  padding: 40px;
+  border: 1px solid #e1e5eb;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 12px 36px rgb(23 32 51 / 6%);
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  color: #5c6e8a;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 8px;
+  font-size: clamp(28px, 5vw, 36px);
+  letter-spacing: -0.04em;
+}
+
+.intro {
+  margin-bottom: 32px;
+  color: #667085;
+  line-height: 1.5;
+}
+
+.feed-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.input-row {
+  display: flex;
+  gap: 10px;
+}
+
+.input-row input {
+  min-width: 0;
+  flex: 1;
+  padding: 12px 14px;
+  border: 1px solid #cfd5df;
+  border-radius: 7px;
+  color: inherit;
+}
+
+.input-row input:focus {
+  outline: 3px solid rgb(49 91 166 / 18%);
+  border-color: #315ba6;
+}
+
+.input-row button {
+  padding: 0 18px;
+  border: 0;
+  border-radius: 7px;
+  background: #315ba6;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.input-row button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.status {
+  margin: 20px 0 0;
+  color: #667085;
+  font-size: 14px;
+}
+
+.status.error {
+  color: #b42318;
+}
+
+.results {
+  margin-top: 32px;
+  border-top: 1px solid #e8ebf0;
+  padding-top: 24px;
+}
+
+.results h2 {
+  margin-bottom: 16px;
+  font-size: 18px;
+}
+
+.results ul {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.results li {
+  padding: 16px;
+  border: 1px solid #e8ebf0;
+  border-radius: 8px;
+}
+
+.results h3 {
+  margin-bottom: 6px;
+  font-size: 15px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.results a {
+  color: #315ba6;
+  text-decoration: none;
+}
+
+.results a:hover {
+  text-decoration: underline;
+}
+
+.date {
+  margin-bottom: 8px;
+  color: #667085;
+  font-size: 12px;
+}
+
+.content {
+  display: -webkit-box;
+  margin-bottom: 0;
+  overflow: hidden;
+  color: #475467;
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+@media (max-width: 560px) {
+  .page-shell {
+    padding: 24px 14px;
+  }
+
+  .tester {
+    padding: 24px 18px;
+  }
+
+  .input-row {
+    flex-direction: column;
+  }
+
+  .input-row button {
+    min-height: 44px;
+  }
+}
